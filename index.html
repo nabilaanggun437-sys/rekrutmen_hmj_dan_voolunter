@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oprec Prodi TI — Rekrutmen & Volunteer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-flex">
+      <div class="brand">
+        <span class="badge-ti">TI</span>
+        <span>Oprec Prodi TI</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#program">Program</a>
+        <a href="#daftar">Daftar</a>
+        <a href="#status">Status Saya</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Bergabung jadi pengurus atau volunteer Prodi TI</h1>
+        <p>Lihat divisi yang dibuka, cek sisa kuotanya, lalu daftar dan pantau status seleksi dalam satu tempat.</p>
+      </div>
+      <div class="hero-card" id="ringkasan-kuota">
+        <small>Sedang dibuka</small>
+        <div class="big-stat" id="total-kursi">-</div>
+        <div id="daftar-program-aktif">Memuat program...</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <section id="program">
+      <h2>Program & Divisi</h2>
+      <div id="program-list" class="stack"></div>
+    </section>
+
+    <section id="daftar" class="card-box">
+      <h2>Formulir Pendaftaran Divisi</h2>
+      <form id="form-pendaftaran">
+        <label for="nim-input">NIM (11 digit)</label>
+        <input id="nim-input" type="text" maxlength="11" placeholder="Contoh: 25080960010" required />
+
+        <label for="divisi-select">Pilih Divisi</label>
+        <select id="divisi-select" required></select>
+
+        <label for="alasan-input">Kenapa kamu ingin bergabung? (minimal 20 karakter)</label>
+        <textarea id="alasan-input" rows="4" minlength="20" placeholder="Tuliskan alasan dan motivasi Anda..." required></textarea>
+
+        <button type="submit" class="btn-primary">Kirim Pendaftaran</button>
+      </form>
+      <p id="form-feedback" class="feedback"></p>
+    </section>
+
+    <section id="status" class="card-box">
+      <h2>Cek Status Pendaftaran</h2>
+      <div class="inline-row">
+        <input id="cek-nim" type="text" maxlength="11" placeholder="Masukkan NIM Anda" />
+        <button type="button" id="btn-cek-status" class="btn-secondary">Lihat Status</button>
+      </div>
+      <div id="hasil-status" class="stack"></div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

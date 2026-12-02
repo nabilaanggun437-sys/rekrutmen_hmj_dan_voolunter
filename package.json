@@ -1,0 +1,8 @@
+{
+  "name": "si-rekrutmen-prodi-ti",
+  "version": "1.0.0",
+  "main": "index.html",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}
